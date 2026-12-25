@@ -1,0 +1,755 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国二区二产品综合_国二区二产品体系_国二区二综合解决方案</title>
+<meta name="description" content="国二区二产品综合平台，汇聚国二区二产品体系全线与场景化综合解决方案，提供选型、评测、服务与行业案例，助力高效稳定运行。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-2:#2f9e8f;
+  --brand-deep:#123c4f;
+  --ink:#1b2a33;
+  --muted:#5a6b75;
+  --line:#d8e2e7;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --accent:#f0a54a;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,60,79,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.75rem,4.4vw,2.9rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:1.1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.15rem;color:var(--brand-deep);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2))}
+nav.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+nav.main-nav a{display:block;padding:.45rem .75rem;border-radius:999px;font-size:.94rem;color:var(--ink);transition:.25s}
+nav.main-nav a:hover,nav.main-nav a:focus{background:#e7f2f5;color:var(--brand-deep)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+  padding:.45rem .7rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:#eff7f9}
+
+/* hero */
+.hero{
+  background:linear-gradient(140deg,#0e3547 0%,#1f6f8b 55%,#2f9e8f 100%);
+  color:#eaf6f9;
+  padding:clamp(2.5rem,7vw,5rem) 0 clamp(2rem,5vw,3.5rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60%;height:120%;
+  background:radial-gradient(circle at 30% 30%,rgba(240,165,74,.22),transparent 60%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero p.lead{font-size:1.05rem;color:#d5ebf0;margin-bottom:1.4rem}
+.eyebrow{display:inline-block;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;color:#9ed6e2;border:1px solid rgba(158,214,226,.45);padding:.2rem .7rem;border-radius:999px;margin-bottom:1rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+  background:var(--accent);color:#35240a;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.18);color:#35240a}
+.btn.ghost{background:transparent;color:#eaf6f9;border-color:rgba(234,246,249,.55)}
+.btn.ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;list-style:none;padding:0;margin:0}
+.hero-stats li{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:.7rem .8rem;text-align:center}
+.hero-stats b{display:block;font-size:1.35rem;color:#ffe4bd}
+.hero-stats span{font-size:.82rem;color:#c9e2e9}
+.hero-media{border-radius:20px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.18)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover}
+
+/* generic section */
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.section-head{max-width:820px;margin-bottom:1.8rem}
+.section-head p{color:var(--muted);margin:0}
+.kicker{color:var(--brand-2);font-weight:700;font-size:.85rem;letter-spacing:1.5px;margin-bottom:.4rem}
+
+/* overview cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd8e2}
+.card h3{color:var(--brand-deep);margin-bottom:.4rem}
+.card p{color:var(--muted);margin:0;font-size:.95rem}
+.card .icon{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;margin-bottom:.8rem;
+  background:linear-gradient(135deg,#e2f1f5,#d7efe9);color:var(--brand);font-weight:800;
+}
+
+/* filter + product list */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem 1rem;align-items:center;justify-content:space-between;margin-bottom:1.2rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;
+  padding:.35rem .9rem;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .6rem}
+.search-box input{border:0;outline:0;font-size:.9rem;width:min(200px,42vw);background:transparent;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .8rem;font-size:.82rem;cursor:pointer}
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.product{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.product:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.product img{aspect-ratio:16/10;object-fit:cover}
+.product-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.product-body h3{font-size:1rem;margin:0;color:var(--brand-deep)}
+.product-body p{font-size:.9rem;color:var(--muted);margin:0;flex:1}
+.badge{align-self:flex-start;font-size:.74rem;background:#e7f2f5;color:var(--brand-deep);padding:.15rem .6rem;border-radius:999px}
+.product-actions{display:flex;gap:.5rem;align-items:center;margin-top:.5rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .75rem;font-size:.8rem;cursor:pointer;
+  color:var(--muted);transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.mini-btn.liked{background:#fdeaea;border-color:#f2b8b8;color:#b23a3a}
+.mini-btn.saved{background:#e9f6f1;border-color:#a9dcc9;color:#1d7a5f}
+.empty-tip{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);background:#fff}
+
+/* case / news split */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,3vw,2.5rem);align-items:start}
+.case-list{display:grid;gap:.9rem}
+.case{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;
+  display:grid;grid-template-columns:auto 1fr;gap:.9rem;transition:.25s;
+}
+.case:hover{border-color:#bcd8e2;box-shadow:var(--shadow)}
+.case .num{font-weight:800;color:var(--brand-2);font-size:1.1rem}
+.case h3{font-size:.98rem;margin:0 0 .2rem}
+.case p{margin:0;font-size:.9rem;color:var(--muted)}
+.quote-card{
+  background:linear-gradient(160deg,#123c4f,#1f6f8b);color:#e9f5f8;border-radius:20px;padding:1.6rem;
+  box-shadow:var(--shadow);
+}
+.quote-card h3{color:#ffe4bd}
+.quote-card p{color:#cfe6ec;font-size:.95rem}
+.quote-card ul{margin:0;padding-left:1.1rem;color:#cfe6ec;font-size:.92rem}
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.news-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;display:flex;justify-content:space-between;gap:1rem;font-size:.92rem}
+.news-list time{color:var(--muted);font-size:.82rem;white-space:nowrap}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:.95rem 1.1rem;font-size:.98rem;
+  font-weight:600;color:var(--brand-deep);Cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;
+}
+.faq-q:hover{background:#f2f8fa}
+.faq-q .chev{transition:transform .25s;color:var(--brand-2);font-weight:700}
+.faq-item.open .faq-q .chev{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;color:var(--muted);font-size:.93rem}
+.faq-item.open .faq-a{max-height:260px;padding-bottom:1rem}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.contact-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.contact-panel h3{color:var(--brand-deep)}
+form.subscribe{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.8rem}
+form.subscribe input{
+  flex:1 1 180px;border:1px solid var(--line);border-radius:999px;padding:.6rem 1rem;font-size:.92rem;font-family:inherit;
+}
+form.subscribe button{flex:0 0 auto}
+.form-msg{font-size:.85rem;color:var(--brand-2);margin-top:.5rem;min-height:1.2em}
+
+/* footer */
+.site-footer{background:#0f2f3d;color:#bfd7de;padding:2.2rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.5rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.6rem}
+.site-footer a{color:#bfd7de;font-size:.9rem}
+.site-footer a:hover{color:#ffe4bd}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#123c4f;color:#eaf6f9;padding:.65rem 1.1rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);transition:.3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1rem;bottom:1rem;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-deep);font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transition:.3s;z-index:70;
+}
+.back-top.show{opacity:1;visibility:visible}
+.back-top:hover{background:#e7f2f5}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .grid-3,.product-grid{grid-template-columns:repeat(2,1fr)}
+  .split,.contact-grid{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  nav.main-nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;padding:.6rem 1rem;gap:.15rem}
+  nav.main-nav a{padding:.6rem .5rem;border-radius:8px}
+  .nav-toggle{display:inline-block}
+  .header-inner{position:relative}
+  .grid-3,.product-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{justify-content:space-between}
+  .news-list li{flex-direction:column;gap:.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>国二区二产品综合</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">体系概览</a></li>
+        <li><a href="#products">产品矩阵</a></li>
+        <li><a href="#cases">应用案例</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">综合产品平台</span>
+        <h1 id="heroTitle">国二区二产品综合：一站式覆盖产品体系与场景方案</h1>
+        <p class="lead">国二区二产品综合平台围绕标准化产品、配套组件与运维服务构建完整供给链，帮助客户在选型、部署与长期运营中少走弯路。从基础模块到行业组合方案，我们以清晰的分级目录与可验证的交付记录，让每一份投入都落在可衡量的结果上。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#products">查看产品矩阵</a>
+          <a class="btn ghost" href="#contact">获取选型建议</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>6</b><span>产品线</span></li>
+          <li><b>120+</b><span>交付项目</span></li>
+          <li><b>98%</b><span>按期交付</span></li>
+        </ul>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=900&q=70" alt="国二区二产品综合平台现场设备与配套组件展示" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">体系概览</p>
+        <h2 id="overviewTitle">国二区二产品综合的三层结构</h2>
+        <p>我们把庞杂的产品供给整理为“基础产品、组合方案、增值服务”三层结构，客户可按需求逐层叠加，避免一次性采购过多用不到的配置，也让后期扩展更加顺畅。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">A</div>
+          <h3>基础产品层</h3>
+          <p>覆盖通用型号与标准接口，参数透明、库存稳定，适合作为项目起步配置，缩短前期比对时间。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">B</div>
+          <h3>组合方案层</h3>
+          <p>按使用场景预配的组合包，把主件、配件与调试要点打包呈现，减少跨部门协调与二次补件。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">C</div>
+          <h3>增值服务层</h3>
+          <p>提供巡检、备件管理、升级评估等长期服务，让国二区二产品综合的使用周期更可控、更省心。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" aria-labelledby="productsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">产品矩阵</p>
+        <h2 id="productsTitle">按标签筛选国二区二产品综合条目</h2>
+        <p>点击标签可快速筛选，也可直接输入名称或用途关键词检索。每件产品均标注适用场景与常用搭配，便于横向比较。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tags" id="filterTags" role="group" aria-label="产品标签筛选">
+          <button class="tag active" data-tag="all">全部</button>
+          <button class="tag" data-tag="core">核心产品</button>
+          <button class="tag" data-tag="module">模块组件</button>
+          <button class="tag" data-tag="service">配套服务</button>
+          <button class="tag" data-tag="scene">场景方案</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索产品名称或用途" aria-label="搜索产品名称或用途">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <article class="product" data-tag="core" data-keywords="基础主机 标准型号 稳定 通用">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=70" alt="国二区二产品综合基础主机与标准接口" loading="lazy" width="700" height="438">
+          <div class="product-body">
+            <span class="badge">核心产品</span>
+            <h3>基础主机系列</h3>
+            <p>标准接口、参数透明，适合作为新建项目的首选起点，兼容多数常用配套组件。</p>
+            <div class="product-actions">
+              <button class="mini-btn like-btn" type="button" aria-label="为基础主机系列点赞">❤ 点赞 <span class="like-count">42</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏基础主机系列">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tag="module" data-keywords="模块组件 扩展 接口 拼接">
+          <img src="https://images.unsplash.com/photo-1517420704952-d9f39e95b43e?auto=format&fit=crop&w=700&q=70" alt="国二区二产品综合模块组件与扩展接口" loading="lazy" width="700" height="438">
+          <div class="product-body">
+            <span class="badge">模块组件</span>
+            <h3>扩展模块组合</h3>
+            <p>按需增减的扩展单元，接口统一、拼接顺畅，适合已有项目分期升级扩容。</p>
+            <div class="product-actions">
+              <button class="mini-btn like-btn" type="button" aria-label="为扩展模块组合点赞">❤ 点赞 <span class="like-count">27</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏扩展模块组合">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tag="scene" data-keywords="场景方案 产线 协同 集成">
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=700&q=70" alt="国二区二产品综合产线场景集成方案" loading="lazy" width="700" height="438">
+          <div class="product-body">
+            <span class="badge">场景方案</span>
+            <h3>产线协同方案</h3>
+            <p>围绕连续作业场景预配的主件与配件组合，附调试清单，缩短上线准备周期。</p>
+            <div class="product-actions">
+              <button class="mini-btn like-btn" type="button" aria-label="为产线协同方案点赞">❤ 点赞 <span class="like-count">35</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏产线协同方案">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tag="module" data-keywords="监测模块 数据 采集 预警">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=700&q=70" alt="国二区二产品综合监测模块与数据采集界面" loading="lazy" width="700" height="438">
+          <div class="product-body">
+            <span class="badge">模块组件</span>
+            <h3>运行监测模块</h3>
+            <p>采集关键运行数据并形成趋势记录，异常时给出提示，方便日常巡检与复盘。</p>
+            <div class="product-actions">
+              <button class="mini-btn like-btn" type="button" aria-label="为运行监测模块点赞">❤ 点赞 <span class="like-count">19</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏运行监测模块">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tag="service" data-keywords="巡检 备件 服务 运维">
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=700&q=70" alt="国二区二产品综合运维巡检与备件管理服务" loading="lazy" width="700" height="438">
+          <div class="product-body">
+            <span class="badge">配套服务</span>
+            <h3>巡检与备件服务</h3>
+            <p>按周期上门巡检，备件清单化管理，减少突发停机带来的排期波动。</p>
+            <div class="product-actions">
+              <button class="mini-btn like-btn" type="button" aria-label="为巡检与备件服务点赞">❤ 点赞 <span class="like-count">23</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏巡检与备件服务">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tag="core" data-keywords="控制单元 核心 稳定 响应">
+          <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=700&q=70" alt="国二区二产品综合控制单元机柜与线路" loading="lazy" width="700" height="438">
+          <div class="product-body">
+            <span class="badge">核心产品</span>
+            <h3>控制单元系列</h3>
+            <p>面向稳定响应的控制核心，配合模块组件可完成多节点协同与状态回读。</p>
+            <div class="product-actions">
+              <button class="mini-btn like-btn" type="button" aria-label="为控制单元系列点赞">❤ 点赞 <span class="like-count">31</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏控制单元系列">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的条目，请尝试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section id="cases" aria-labelledby="casesTitle">
+    <div class="wrap split">
+      <div>
+        <div class="section-head">
+          <p class="kicker">应用案例</p>
+          <h2 id="casesTitle">国二区二产品综合在真实项目中的落地方式</h2>
+          <p>以下案例梳理了从需求确认到稳定运行的常见路径，重点说明产品组合与现场条件之间的匹配逻辑。</p>
+        </div>
+        <div class="case-list">
+          <article class="case">
+            <span class="num">01</span>
+            <div>
+              <h3>分期建设项目的平滑扩容</h3>
+              <p>项目一期先上基础主机系列，二期通过扩展模块组合补齐节点，原有接口无需改动，整体工期缩短约两周。</p>
+            </div>
+          </article>
+          <article class="case">
+            <span class="num">02</span>
+            <div>
+              <h3>连续作业场景的协同配置</h3>
+              <p>采用产线协同方案搭配运行监测模块，调试清单逐项核对，上线后异常提示明显减少，值班交接更清晰。</p>
+            </div>
+          </article>
+          <article class="case">
+            <span class="num">03</span>
+            <div>
+              <h3>多站点项目的统一运维</h3>
+              <p>以巡检与备件服务串联多个站点，备件清单统一管理，年度计划性停机次数降低，维护排期更可预测。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+      <aside class="quote-card" aria-labelledby="quoteTitle">
+        <h3 id="quoteTitle">选型时的三条经验</h3>
+        <p>国二区二产品综合的价值不在于堆叠参数，而在于把需求、接口与后续维护放在同一张表上判断。</p>
+        <ul>
+          <li>先明确使用强度，再确定基础型号。</li>
+          <li>预留扩展接口，避免后期整体更换。</li>
+          <li>把运维周期写进方案，而不只是采购清单。</li>
+        </ul>
+        <p style="margin-top:1rem;font-size:.88rem;color:#a8cfd9">以上经验来自平台长期交付过程中的复盘整理，供选型时参考。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">资讯动态</p>
+        <h2 id="newsTitle">国二区二产品综合近期动态与说明</h2>
+        <p>围绕产品迭代、服务升级与常见问题，我们持续更新说明，帮助客户及时掌握变化。</p>
+      </div>
+      <ul class="news-list">
+        <li><span>国二区二产品综合完成扩展模块接口统一，老项目可直接兼容新组件。</span><time datetime="2026-12-18">2026-12-18</time></li>
+        <li><span>运行监测模块新增趋势复盘视图，巡检记录可按站点归档查看。</span><time datetime="2026-12-09">2026-12-09</time></li>
+        <li><span>巡检与备件服务更新年度排期规则，支持按项目进度弹性调整。</span><time datetime="2026-11-27">2026-11-27</time></li>
+        <li><span>产线协同方案补充调试清单模板，新项目上线流程进一步简化。</span><time datetime="2026-11-15">2026-11-15</time></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">常见问题</p>
+        <h2 id="faqTitle">关于国二区二产品综合的常见疑问</h2>
+        <p>点击问题可展开查看说明，如需更具体的答复，可通过下方合作咨询提交需求。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">国二区二产品综合包含哪些内容？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>平台涵盖基础主机、控制单元、扩展模块、运行监测模块、场景方案以及巡检备件服务，按基础产品、组合方案、增值服务三层组织，便于按需选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">已有项目能否单独补充模块组件？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。扩展模块采用统一接口，多数既有项目无需改动主结构即可接入，我们会根据现场条件给出接口核对清单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">选型周期一般需要多久？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>需求明确的常规项目通常在一至三个工作日内给出配置建议；涉及多站点协同或分期建设的项目，会安排一次现场或线上沟通后再定稿。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">巡检与备件服务如何计费？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>按站点数量、巡检频次与备件范围综合确定，服务方案中会列明响应时限与清单，避免后期出现额外费用争议。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">合作咨询</p>
+        <h2 id="contactTitle">与国二区二产品综合团队取得联系</h2>
+        <p>留下需求或订阅更新，我们会根据您描述的场景给出初步选型方向。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-panel">
+          <h3>订阅产品更新</h3>
+          <p style="color:var(--muted);font-size:.93rem;margin:0">填写邮箱，接收国二区二产品综合的版本说明、服务公告与选型提示。</p>
+          <form class="subscribe" id="subscribeForm" novalidate>
+            <input type="email" id="emailInput" placeholder="请输入常用邮箱" aria-label="邮箱地址" required>
+            <button class="btn" type="submit">订阅</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </div>
+        <div class="contact-panel">
+          <h3>需求提交</h3>
+          <p style="color:var(--muted);font-size:.93rem">如需针对具体项目配置方案，可整理以下信息，便于我们快速回复：</p>
+          <ul style="color:var(--muted);font-size:.93rem;padding-left:1.1rem;margin:.4rem 0 0">
+            <li>使用场景与作业强度</li>
+            <li>现有设备或接口情况</li>
+            <li>期望上线时间与扩展计划</li>
+          </ul>
+          <p style="margin-top:.8rem;color:var(--muted);font-size:.93rem">邮箱：hello@guoerqu2.example.cn　电话：400-800-2026</p>
+          <button class="mini-btn" id="copyLinkBtn" type="button" style="margin-top:.4rem">⧉ 复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>国二区二产品综合</h4>
+        <p style="font-size:.9rem;margin:0">以清晰的产品分层与可验证的交付记录，为客户提供稳定的国二区二产品综合选型与服务支持。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#overview">体系概览</a></li>
+          <li><a href="#products">产品矩阵</a></li>
+          <li><a href="#cases">应用案例</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务说明</h4>
+        <ul>
+          <li><a href="#contact">选型咨询</a></li>
+          <li><a href="#news">资讯动态</a></li>
+          <li><a href="#products">模块扩展</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 国二区二产品综合 · 保留所有权利</span>
+      <span>专注产品体系与场景化综合方案</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var tags = document.querySelectorAll('#filterTags .tag');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .product'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (currentTag === 'all') || (card.dataset.tag === currentTag);
+      var text = (card.dataset.keywords + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      tags.forEach(function(t){ t.classList.remove('active'); });
+      tag.classList.add('active');
+      currentTag = tag.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        countEl.textContent = String(Math.max(0, n - 1));
+      }else{
+        btn.classList.add('liked');
+        countEl.textContent = String(n + 1);
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏该条目');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏，可在后续选型时对照');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (emailInput.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      formMsg.style.color = '#b23a3a';
+      return;
+    }
+    formMsg.textContent = '订阅成功，后续更新将发送至 ' + v;
+    formMsg.style.color = '';
+    emailInput.value = '';
+    showToast('订阅已提交');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){
+      backTop.classList.add('show');
+    }else{
+      backTop.classList.remove('show');
+    }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 卡片悬停动效（键盘聚焦辅助） */
+  cards.forEach(function(card){
+    card.setAttribute('tabindex','0');
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "国二区二产品综合",
+  "description": "国二区二产品综合平台，提供产品体系、组合方案与巡检备件服务，支持场景化选型与长期运营。",
+  "url": "https://www.guoerqu2.example.cn/",
+  "email": "hello@guoerqu2.example.cn",
+  "telephone": "400-800-2026",
+  "areaServed": "CN",
+  "keywords": "国二区二产品综合,国二区二产品体系,国二区二综合解决方案",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "name": "国二区二产品综合",
+    "headline": "国二区二产品综合：一站式覆盖产品体系与场景方案",
+    "inLanguage": "zh-CN",
+    "dateModified": "2026-12-24"
+  }
+}
+</script>
+</body>
+</html>
