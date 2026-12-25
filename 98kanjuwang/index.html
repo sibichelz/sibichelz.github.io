@@ -1,0 +1,913 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>98看剧网在线观看_高清剧集在线观看入口_影视资源在线播放</title>
+<meta name="description" content="98看剧网在线观看提供高清剧集在线观看入口，汇集热播国产剧、短剧、纪录与动画，支持剧单筛选、收藏点赞与常见问题解答。">
+<meta name="keywords" content="98看剧网在线观看,高清剧集在线观看,影视资源在线播放,追剧导航">
+<meta name="theme-color" content="#0b2740">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --brand:#0f4c81;
+  --brand-2:#1c6ea4;
+  --accent:#f2a33c;
+  --accent-dark:#d98a1c;
+  --ink:#12232f;
+  --muted:#4f6373;
+  --line:#dbe5ec;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --ok:#128a5b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,76,129,.1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent-dark)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(1160px,92%);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(11,39,64,.96);backdrop-filter:blur(8px);color:#eaf2f8;border-bottom:1px solid rgba(255,255,255,.12)}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.35rem;letter-spacing:.5px;color:#fff;display:flex;align-items:center;gap:.55rem}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-toggle{display:none;background:transparent;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:10px;padding:.4rem .7rem;font-size:1.2rem;cursor:pointer}
+.site-nav{display:flex;gap:.2rem;flex-wrap:wrap}
+.site-nav a{color:#dce9f2;padding:.45rem .8rem;border-radius:999px;font-size:.95rem;transition:background .2s,color .2s}
+.site-nav a:hover,.site-nav a:focus-visible{background:rgba(242,163,60,.2);color:#fff}
+
+/* hero */
+.hero{position:relative;background:radial-gradient(1200px 500px at 80% -10%,#1c6ea4 0%,#0b2740 60%);color:#eaf2f8;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:url("https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=1400&q=60") center/cover no-repeat;opacity:.18;mix-blend-mode:luminosity}
+.hero-in{position:relative;z-index:2;padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.2rem,5vw,4rem);display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.4rem;background:rgba(242,163,60,.18);color:#ffd79c;border:1px solid rgba(242,163,60,.45);padding:.25rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:.12em}
+h1{font-size:clamp(1.75rem,4.2vw,2.9rem);line-height:1.3;margin:.9rem 0 .8rem;font-weight:800;letter-spacing:.5px}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#c9dbe8;max-width:46rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;border:0;border-radius:999px;padding:.8rem 1.6rem;font-size:1rem;font-weight:700;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#2b1c00;box-shadow:0 8px 22px rgba(242,163,60,.35)}
+.btn-primary:hover{background:#ffb652;color:#2b1c00}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.38)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffd79c;line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:#a9c4d6}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:var(--radius);padding:1rem;backdrop-filter:blur(6px)}
+.hero-card img{border-radius:10px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card p{margin:.8rem .2rem 0;font-size:.92rem;color:#d6e6f2}
+.hero-card .tagrow{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.7rem}
+.tag{font-size:.75rem;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);color:#e9f3fa;padding:.15rem .55rem;border-radius:999px}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:52rem;margin-bottom:2rem}
+.sec-head .kicker{color:var(--brand-2);font-weight:700;font-size:.85rem;letter-spacing:.18em;text-transform:uppercase}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.35;margin:.35rem 0 .6rem}
+h3{font-size:1.12rem;line-height:1.5;margin:0 0 .4rem}
+.sec-head p{color:var(--muted);margin:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 2px 8px rgba(15,76,129,.05)}
+
+/* search & filters */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .4rem .35rem 1rem;flex:1 1 280px;max-width:440px;box-shadow:0 2px 10px rgba(15,76,129,.05)}
+.search-box input{border:0;outline:none;font-size:1rem;flex:1;padding:.45rem 0;background:transparent;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.5rem 1.1rem;font-weight:700;cursor:pointer}
+.search-box button:hover{background:var(--brand-2)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:.4rem .95rem;font-size:.9rem;cursor:pointer;transition:all .2s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.filter-note{font-size:.88rem;color:var(--muted);margin:.2rem 0 1.2rem;min-height:1.4em}
+
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.tile{overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s}
+.tile:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd4e4}
+.tile-media{position:relative}
+.tile-media img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.badge{position:absolute;left:.6rem;top:.6rem;background:rgba(11,39,64,.85);color:#fff;font-size:.72rem;padding:.15rem .55rem;border-radius:999px;letter-spacing:.05em}
+.badge.hot{background:var(--accent);color:#2b1c00;font-weight:700}
+.tile-body{padding:1rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tile-meta{font-size:.82rem;color:var(--muted);display:flex;gap:.7rem;flex-wrap:wrap}
+.tile-desc{font-size:.92rem;color:#3c5163;margin:.1rem 0 .3rem;flex:1}
+.tile-actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+.mini{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.85rem;color:var(--muted);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:all .18s}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini[aria-pressed="true"]{background:#e7f1f8;border-color:var(--brand-2);color:var(--brand);font-weight:700}
+.mini.liked[aria-pressed="true"]{background:#fdeede;border-color:var(--accent-dark);color:#9a5d00}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* intro / split */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.prose p{color:#33485a;margin:0 0 1rem}
+.prose h3{margin-top:1.4rem}
+.list-check li{position:relative;padding-left:1.6rem;margin-bottom:.7rem;color:#33485a}
+.list-check li::before{content:"✓";position:absolute;left:0;top:0;color:var(--ok);font-weight:800}
+
+/* feature cards */
+.features{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.feature{padding:1.4rem;border-radius:var(--radius);background:#fff;border:1px solid var(--line);transition:transform .2s,box-shadow .2s}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature .ico{width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;background:#eaf3fa;color:var(--brand);font-size:1.3rem;margin-bottom:.8rem}
+.feature p{color:var(--muted);font-size:.94rem;margin:.2rem 0 0}
+
+/* columns: news + ranking */
+.two-col{display:grid;grid-template-columns:1.35fr .95fr;gap:1.6rem;align-items:start}
+.news-item{display:flex;gap:1rem;padding:1rem;border-bottom:1px solid var(--line);text-decoration:none;color:inherit;transition:background .2s}
+.news-item:last-child{border-bottom:0}
+.news-item:hover{background:#f8fbfd}
+.news-item time{flex:0 0 3.4rem;color:var(--accent-dark);font-weight:700;font-size:.86rem;line-height:1.4}
+.news-item h3{font-size:1rem;margin:0 0 .25rem}
+.news-item p{margin:0;font-size:.9rem;color:var(--muted)}
+.rank-list li{display:flex;gap:.9rem;align-items:flex-start;padding:.85rem 1rem;border-bottom:1px solid var(--line)}
+.rank-list li:last-child{border-bottom:0}
+.rank-list .no{font-weight:800;color:#b9cbda;font-size:1.2rem;line-height:1.2;width:1.7rem}
+.rank-list li:nth-child(-n+3) .no{color:var(--accent-dark)}
+.rank-list strong{display:block;font-size:.98rem}
+.rank-list span{font-size:.85rem;color:var(--muted)}
+
+/* FAQ */
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin-bottom:.7rem}
+.faq details[open]{border-color:var(--brand-2);box-shadow:0 6px 18px rgba(15,76,129,.08)}
+.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand-2);font-weight:800}
+.faq details[open] summary::after{content:"－"}
+.faq p{color:#3c5163;margin:.7rem 0 0;font-size:.95rem}
+
+/* CTA */
+.cta{background:linear-gradient(120deg,#0b2740,#1c6ea4);color:#eaf2f8;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);text-align:center;box-shadow:var(--shadow)}
+.cta h2{color:#fff}
+.cta p{color:#c9dbe8;max-width:44rem;margin:0 auto 1.5rem}
+.cta-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+
+/* footer */
+.site-footer{background:#0a1f31;color:#a9c4d6;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer a{color:#a9c4d6;font-size:.9rem}
+.site-footer a:hover{color:#ffd79c}
+.site-footer li{margin-bottom:.45rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#7fa0b8}
+
+/* to-top + toast + modal */
+.to-top{position:fixed;right:1rem;bottom:1rem;width:2.9rem;height:2.9rem;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:var(--shadow);z-index:40}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+.toast{position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.2rem);background:#12232f;color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s;z-index:60;box-shadow:var(--shadow)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(8,22,34,.6);display:none;place-items:center;padding:1.2rem;z-index:70}
+.modal-mask.open{display:grid}
+.modal{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;box-shadow:var(--shadow);max-height:86vh;overflow:auto}
+.modal h3{margin-top:0}
+.modal textarea,.modal input{width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem;font:inherit;color:var(--ink);margin:.4rem 0 .8rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.btn-sm{padding:.55rem 1.2rem;font-size:.92rem}
+.btn-outline{background:#fff;color:var(--brand);border:1px solid var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-in{grid-template-columns:1fr;gap:1.6rem}
+  .hero-card{max-width:520px}
+  .two-col{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:inline-block}
+  .site-nav{display:none;position:absolute;left:0;right:0;top:100%;background:#0b2740;flex-direction:column;padding:.6rem 4%;border-bottom:1px solid rgba(255,255,255,.15)}
+  .site-nav.open{display:flex}
+  .site-nav a{padding:.65rem .5rem;border-radius:8px}
+  .header-in{position:relative;flex-wrap:wrap}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+}
+@media (max-width:480px){
+  .grid{grid-template-columns:1fr}
+  .btn{width:100%}
+  .hero-actions{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="logo" href="#home" aria-label="98看剧网在线观看 首页"><span class="dot" aria-hidden="true"></span>98看剧网在线观看</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="站内导航">
+      <a href="#home">首页</a>
+      <a href="#library">剧库筛选</a>
+      <a href="#service">观看指南</a>
+      <a href="#news">追剧资讯</a>
+      <a href="#ranking">热播榜单</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="home" aria-labelledby="heroTitle">
+    <div class="wrap hero-in">
+      <div>
+        <span class="eyebrow">高清剧集 · 每日更新</span>
+        <h1 id="heroTitle">98看剧网在线观看：把想看的剧集集中在一个入口</h1>
+        <p class="lead">98看剧网在线观看面向爱追剧的观众，按题材、地区、更新节奏整理剧目，提供高清剧集在线观看入口与清晰剧单。你可以在同一个页面完成检索、筛选、收藏与剧集资讯查阅，不必在多个站点之间来回跳转。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入剧库筛选</a>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享本页入口</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,286+</strong><span>已收录剧集条目</span></div>
+          <div><strong>24 小时</strong><span>更新节奏巡检</span></div>
+          <div><strong>8 类</strong><span>题材筛选维度</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日推荐剧集">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="影院座椅与银幕前的观影氛围，对应98看剧网在线观看的剧集入口" width="900" height="563" loading="lazy">
+        <p><strong>今日主推：</strong>《雾港长夜》——以港口工厂为背景的悬疑剧，节奏稳定，适合连看三集。</p>
+        <div class="tagrow"><span class="tag">悬疑</span><span class="tag">6 集连更</span><span class="tag">支持收藏</span></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section id="library" aria-labelledby="libTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">剧库筛选</span>
+        <h2 id="libTitle">按题材快速找到想看的剧集</h2>
+        <p>输入剧名或关键词即时过滤剧目，也可以点击题材标签切换范围。筛选结果会同步更新条数，方便你判断是否还有未浏览的内容。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索剧名</label>
+          <input id="searchInput" type="search" placeholder="搜索剧名，如：长夜、雾港、青春" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="题材标签筛选">
+          <button class="chip is-active" type="button" data-filter="全部">全部</button>
+          <button class="chip" type="button" data-filter="悬疑">悬疑</button>
+          <button class="chip" type="button" data-filter="都市">都市</button>
+          <button class="chip" type="button" data-filter="古装">古装</button>
+          <button class="chip" type="button" data-filter="青春">青春</button>
+          <button class="chip" type="button" data-filter="纪实">纪实</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示 6 部剧集，题材：全部。</p>
+
+      <div class="grid" id="grid">
+        <article class="card tile" data-title="雾港长夜" data-genre="悬疑">
+          <div class="tile-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="夜幕下的港口与冷色灯光，雾港长夜剧集封面场景" width="600" height="375" loading="lazy">
+            <span class="badge hot">热播</span>
+          </div>
+          <div class="tile-body">
+            <h3>雾港长夜</h3>
+            <div class="tile-meta"><span>悬疑</span><span>国产</span><span>共 24 集</span></div>
+            <p class="tile-desc">码头调度员在一次夜间巡检中发现异常记录，旧案与新线索互相咬合，适合喜欢慢热推理的观众。</p>
+            <div class="tile-actions">
+              <button class="mini like" type="button" aria-pressed="false">👍 <span>1,284</span></button>
+              <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card tile" data-title="春潮小店" data-genre="都市">
+          <div class="tile-media">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=600&q=70" alt="临街小店橱窗与暖色招牌，都市剧春潮小店场景" width="600" height="375" loading="lazy">
+            <span class="badge">更新中</span>
+          </div>
+          <div class="tile-body">
+            <h3>春潮小店</h3>
+            <div class="tile-meta"><span>都市</span><span>国产</span><span>更新至 18 集</span></div>
+            <p class="tile-desc">三位老同学合开一家深夜食堂式的小铺，用一桌桌家常故事讨论友情、房租与选择。</p>
+            <div class="tile-actions">
+              <button class="mini like" type="button" aria-pressed="false">👍 <span>932</span></button>
+              <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card tile" data-title="青瓦听雨" data-genre="古装">
+          <div class="tile-media">
+            <img src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&w=600&q=70" alt="青瓦屋檐与雨天的古建庭院，古装剧青瓦听雨画面" width="600" height="375" loading="lazy">
+            <span class="badge">口碑</span>
+          </div>
+          <div class="tile-body">
+            <h3>青瓦听雨</h3>
+            <div class="tile-meta"><span>古装</span><span>国产</span><span>共 36 集</span></div>
+            <p class="tile-desc">一位负责修缮古宅的年轻匠人与旧族谱产生关联，服化道考究，长线叙事不急不躁。</p>
+            <div class="tile-actions">
+              <button class="mini like" type="button" aria-pressed="false">👍 <span>1,507</span></button>
+              <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card tile" data-title="操场第七跑道" data-genre="青春">
+          <div class="tile-media">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=600&q=70" alt="黄昏下的塑胶跑道与少年背影，青春剧操场第七跑道场景" width="600" height="375" loading="lazy">
+            <span class="badge">新剧</span>
+          </div>
+          <div class="tile-body">
+            <h3>操场第七跑道</h3>
+            <div class="tile-meta"><span>青春</span><span>国产</span><span>更新至 10 集</span></div>
+            <p class="tile-desc">校队候补队员与转学生互相鼓励，训练、考试和家庭期待交织，节奏轻快干净。</p>
+            <div class="tile-actions">
+              <button class="mini like" type="button" aria-pressed="false">👍 <span>658</span></button>
+              <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card tile" data-title="山海巡检记录" data-genre="纪实">
+          <div class="tile-media">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=70" alt="海岸线山脊与巡检人员行进的纪实记录画面" width="600" height="375" loading="lazy">
+            <span class="badge">纪实</span>
+          </div>
+          <div class="tile-body">
+            <h3>山海巡检记录</h3>
+            <div class="tile-meta"><span>纪实</span><span>国产</span><span>共 8 集</span></div>
+            <p class="tile-desc">跟随巡护队记录台风季前后的海岸线变化，画面克制，信息密度高，适合当作背景知识补课。</p>
+            <div class="tile-actions">
+              <button class="mini like" type="button" aria-pressed="false">👍 <span>421</span></button>
+              <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card tile" data-title="第十三号站台" data-genre="悬疑">
+          <div class="tile-media">
+            <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=600&q=70" alt="深夜铁路站台与列车灯光，悬疑剧第十三号站台封面" width="600" height="375" loading="lazy">
+            <span class="badge">完结</span>
+          </div>
+          <div class="tile-body">
+            <h3>第十三号站台</h3>
+            <div class="tile-meta"><span>悬疑</span><span>国产</span><span>共 20 集</span></div>
+            <p class="tile-desc">故事围绕一条已停运支线展开，每次列车广播都成为线索，结尾回收全部铺垫。</p>
+            <div class="tile-actions">
+              <button class="mini like" type="button" aria-pressed="false">👍 <span>1,046</span></button>
+              <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE / GUIDE -->
+  <section id="service" aria-labelledby="serviceTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">观看指南</span>
+        <h2 id="serviceTitle">98看剧网在线观看的四个实用习惯</h2>
+        <p>把剧库、剧单和提醒组合起来用，追剧会轻松很多。下面这些做法来自观众长期反馈，也是我们整理页面结构时的依据。</p>
+      </div>
+
+      <div class="split">
+        <div class="prose">
+          <h3>一、先筛选，再挑剧</h3>
+          <p>很多人打开剧库后从上往下翻，容易在第一屏就决定放弃。更省时间的做法是先点题材标签缩小范围，再用搜索框输入剧名中的两三个字。高清剧集在线观看并不等于要逐条浏览，把筛选条件交给工具，注意力留给真正想看的作品。</p>
+          <h3>二、收藏排队，一次只看一部</h3>
+          <p>剧集看多了，很容易同时追五六部，最后每部都只记得开头。建议用收藏按钮把想看的条目先存起来，形成自己的剧单，再按更新节奏安排观看。都市剧通常适合工作日碎片时间，悬疑和古装更适合周末连看，节奏差别会影响观感。</p>
+          <h3>三、关注更新节奏</h3>
+          <p>剧库中的“更新中”“完结”“新剧”标识，是为了让观众在点开之前就有预期。对于长线叙事作品，等剧集积累到一定数量再开始看，体验往往更好；而单元剧与纪实类内容则适合随更新随看，不容易断线。</p>
+          <h3>四、把剧集资讯当作延伸阅读</h3>
+          <p>一部剧的拍摄地、改编来源、主创分工与幕后花絮，常常能解释剧情里点到即止的部分。带有影视资源在线播放需求的观众，如果顺手看两篇相关资讯，再回到正片，会发现很多细节并非偶然。本页的资讯与榜单板块，就是为这种延伸阅读准备的。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91ceba?auto=format&fit=crop&w=800&q=70" alt="客厅电视前的晚间追剧场景，用于说明98看剧网在线观看的使用方式" width="800" height="600" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1521302080334-4bebac2763a6?auto=format&fit=crop&w=800&q=70'">
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">页面能力</span>
+        <h2 id="featTitle">为追剧场景准备的细节</h2>
+        <p>从检索到收藏，每个环节都尽量减少多余的点击，让内容本身成为重点。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🔍</div>
+          <h3>即时搜索</h3>
+          <p>输入关键词后列表立即过滤，无需刷新页面；没有结果时会给出明确提示，避免误以为页面出错。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🏷️</div>
+          <h3>题材标签筛选</h3>
+          <p>悬疑、都市、古装、青春、纪实五个方向一键切换，筛选条数实时统计，方便控制浏览范围。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">⭐</div>
+          <h3>收藏与点赞</h3>
+          <p>点击后状态即时保存，按钮文案与数字同步变化，再次点击即可取消，反馈清晰不犹豫。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>移动端友好</h3>
+          <p>窄屏自动折叠导航、卡片单列排布，按钮与文字尺寸适配手指操作，横竖屏切换都不拥挤。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="two-col">
+        <div>
+          <div class="sec-head">
+            <span class="kicker">追剧资讯</span>
+            <h2 id="newsTitle">最近在讨论什么</h2>
+            <p>剧集更新、主创访谈与观众口碑变化，都会影响一部作品的观看体验。以下内容按时间整理。</p>
+          </div>
+          <div class="card">
+            <a class="news-item" href="#news">
+              <time datetime="2026-12-01">12-01</time>
+              <div>
+                <h3>《雾港长夜》进入收官阶段，节奏讨论升温</h3>
+                <p>本周更新的三集集中回收了此前的码头记录线索，观众讨论焦点转向配角的动机是否成立。</p>
+              </div>
+            </a>
+            <a class="news-item" href="#news">
+              <time datetime="2026-11-28">11-28</time>
+              <div>
+                <h3>都市剧《春潮小店》更新至第 18 集</h3>
+                <p>小铺的经营危机成为新主线，评论区对主角们的分工调整看法不一，整体口碑保持稳定。</p>
+              </div>
+            </a>
+            <a class="news-item" href="#news">
+              <time datetime="2026-11-25">11-25</time>
+              <div>
+                <h3>古装剧服化道考据话题带动二次观看</h3>
+                <p>《青瓦听雨》中的庭院陈设与匠作工序被逐帧解读，不少观众表示会回看前几集补细节。</p>
+              </div>
+            </a>
+            <a class="news-item" href="#news">
+              <time datetime="2026-11-22">11-22</time>
+              <div>
+                <h3>纪实类作品《山海巡检记录》上线完整剧集</h3>
+                <p>八集内容覆盖不同季节的海岸线巡护，画面信息量大，适合与地理知识类阅读结合观看。</p>
+              </div>
+            </a>
+            <a class="news-item" href="#news">
+              <time datetime="2026-11-19">11-19</time>
+              <div>
+                <h3>青春剧《操场第七跑道》更新至第 10 集</h3>
+                <p>训练线与家庭线的交叉处理获得好评，观众认为人物成长没有依赖偶然事件推进。</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <aside aria-labelledby="rankTitle">
+          <div class="sec-head" style="margin-bottom:1rem">
+            <span class="kicker">热播榜单</span>
+            <h2 id="rankTitle" style="font-size:1.35rem">观众关注度排行</h2>
+          </div>
+          <div class="card">
+            <ul class="rank-list">
+              <li><span class="no">1</span><div><strong>青瓦听雨</strong><span>古装 · 长线叙事 · 完结</span></div></li>
+              <li><span class="no">2</span><div><strong>雾港长夜</strong><span>悬疑 · 6 集连更 · 热播</span></div></li>
+              <li><span class="no">3</span><div><strong>第十三号站台</strong><span>悬疑 · 收官口碑稳定</span></div></li>
+              <li><span class="no">4</span><div><strong>春潮小店</strong><span>都市 · 更新至 18 集</span></div></li>
+              <li><span class="no">5</span><div><strong>操场第七跑道</strong><span>青春 · 新剧上线</span></div></li>
+              <li><span class="no">6</span><div><strong>山海巡检记录</strong><span>纪实 · 完整八集</span></div></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- RANKING explanation -->
+  <section id="ranking" aria-labelledby="rankSecTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">榜单说明</span>
+        <h2 id="rankSecTitle">榜单是怎么排出来的</h2>
+        <p>榜单不是简单按播放次数排序，而是综合更新活跃度、收藏增量、评论密度与完结后的回看表现，每四十八小时更新一次。</p>
+      </div>
+      <div class="prose" style="max-width:60rem">
+        <p>对观众来说，榜单的最大价值是降低选择成本。一部剧进入前列，通常意味着它在近期有持续的讨论，而不只是首日热度。我们用收藏增量观察长期意愿，用评论密度观察讨论质量，再用更新节奏判断它是否适合立刻开始追。</p>
+        <p>需要提醒的是，榜单并不适合当作唯一标准。评分与排名会随时间漂移，如果你偏爱安静的生活流叙事，纪实与都市类条目往往比悬疑类更合适；如果你习惯连看，那么优先挑选已经完结或接近完结的作品，观看体验会更连贯。剧库中的筛选与榜单配合使用，是找到合适作品最省事的方式。</p>
+        <ul class="list-check" style="margin-top:1.2rem">
+          <li><strong>更新活跃度：</strong>近期是否有稳定更新，断更超过两周的条目自动下调。</li>
+          <li><strong>收藏增量：</strong>四十八小时内的收藏变化，反映观众真实意愿。</li>
+          <li><strong>评论密度：</strong>讨论越集中，往往说明叙事提供了可聊的内容。</li>
+          <li><strong>回看表现：</strong>完结后仍被反复打开的条目，权重会持续保留。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于 98看剧网在线观看 的疑问</h2>
+        <p>点击问题即可展开答案，再次点击收起。以下内容覆盖检索、收藏与使用场景。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>98看剧网在线观看是什么性质的页面？</summary>
+          <p>这是一个面向观众的剧集信息与入口整理页面。我们按题材、地区与更新节奏组织剧目，提供检索、筛选、收藏和剧集资讯，帮助你更快决定看什么、什么时候开始看。</p>
+        </details>
+        <details>
+          <summary>搜索框里的关键词为什么有时搜不到结果？</summary>
+          <p>搜索会同时匹配剧名与简介中的关键词，输入过于宽泛或含有错别字时可能没有结果。此时清空输入并改为点击题材标签，通常能更快缩小范围；列表为空时页面会给出明确提示。</p>
+        </details>
+        <details>
+          <summary>收藏和点赞有什么不同？</summary>
+          <p>收藏表示“打算看或准备回看”，适合用来做剧单；点赞表达“已经看过并认可”，数字会即时变化。两者状态都会保留在当前浏览器会话中，刷新页面后恢复初始值。</p>
+        </details>
+        <details>
+          <summary>移动端使用需要注意什么？</summary>
+          <p>窄屏下导航会折叠为菜单按钮，点击后展开页内锚点。剧库卡片改为单列排布，按钮尺寸也相应变大。如果页面显示不完整，可尝试刷新或调整浏览器缩放比例。</p>
+        </details>
+        <details>
+          <summary>如何把某部剧推荐给朋友？</summary>
+          <p>页面右上方的分享按钮会复制当前入口链接并给出提示，你也可以直接复制浏览器地址栏中的链接。移动端可通过系统分享菜单发送，收到的朋友打开同一入口即可看到相同的剧库与榜单。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="ctaTitle">把想看的剧，放进同一份剧单</h2>
+        <p>98看剧网在线观看的剧库会持续整理更新中的剧集与已完结口碑作品。收藏你想看的条目，下一次打开页面时就不必重新搜索。</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#library">返回剧库</a>
+          <button class="btn btn-ghost" type="button" id="shareBtn2">复制本页入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>98看剧网在线观看</h4>
+        <p style="font-size:.9rem;margin:0 0 .8rem">以剧集信息整理与观看入口为核心，覆盖悬疑、都市、古装、青春与纪实等题材，帮助观众高效选择与收藏。</p>
+        <p style="font-size:.86rem;margin:0">更新巡检：每日 24 小时</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#library">剧库筛选</a></li>
+          <li><a href="#service">观看指南</a></li>
+          <li><a href="#news">追剧资讯</a></li>
+          <li><a href="#ranking">榜单说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>题材分类</h4>
+        <ul>
+          <li><a href="#library" data-jump="悬疑">悬疑剧场</a></li>
+          <li><a href="#library" data-jump="都市">都市生活</a></li>
+          <li><a href="#library" data-jump="古装">古装长线</a></li>
+          <li><a href="#library" data-jump="青春">青春成长</a></li>
+          <li><a href="#library" data-jump="纪实">纪实观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#faq">收藏与点赞说明</a></li>
+          <li><a href="#home">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 98看剧网在线观看 ｜ 剧集信息整理与观看入口</span>
+      <span>页面内容示例整理，更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">填写你的追剧推荐</h3>
+    <p style="color:var(--muted);font-size:.92rem;margin-top:0">告诉我们一部值得加入剧库的作品，我们会整理后更新到榜单与剧库中。</p>
+    <p class="filter-note" id="modalNote" style="margin:0">支持剧名、题材或推荐理由。</p>
+    <form id="reportForm">
+      <label for="reportText" style="font-size:.9rem">推荐内容</label>
+      <textarea id="reportText" rows="4" placeholder="例如：悬疑《雾港长夜》，节奏稳定，建议加入剧库"></textarea>
+      <label for="reportContact" style="font-size:.9rem">联系方式（选填）</label>
+      <input id="reportContact" type="text" placeholder="邮箱或昵称">
+      <div class="modal-actions">
+        <button class="btn btn-outline btn-sm" type="button" id="modalCancel">取消</button>
+        <button class="btn btn-primary btn-sm" type="submit">提交推荐</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var chips = document.getElementById('chips');
+  var tiles = Array.prototype.slice.call(document.querySelectorAll('#grid .tile'));
+  var filterNote = document.getElementById('filterNote');
+  var activeFilter = '全部';
+  var grid = document.getElementById('grid');
+  var emptyEl = null;
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    tiles.forEach(function(tile){
+      var title = (tile.getAttribute('data-title') || '').toLowerCase();
+      var genre = tile.getAttribute('data-genre') || '';
+      var desc = (tile.querySelector('.tile-desc') || {}).textContent || '';
+      var matchText = !q || title.indexOf(q) > -1 || desc.toLowerCase().indexOf(q) > -1;
+      var matchGenre = activeFilter === '全部' || genre === activeFilter;
+      var show = matchText && matchGenre;
+      tile.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    filterNote.textContent = '当前显示 ' + shown + ' 部剧集，题材：' + activeFilter + (q ? '，关键词：' + searchInput.value.trim() : '') + '。';
+    if(shown === 0){
+      if(!emptyEl){
+        emptyEl = document.createElement('p');
+        emptyEl.className = 'empty';
+        emptyEl.textContent = '没有匹配到剧集。换一个关键词，或点击“全部”恢复完整剧库。';
+        grid.appendChild(emptyEl);
+      }
+      emptyEl.style.display = '';
+    }else if(emptyEl){
+      emptyEl.style.display = 'none';
+    }
+  }
+
+  chips.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    chips.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('is-active'); });
+    btn.classList.add('is-active');
+    activeFilter = btn.getAttribute('data-filter') || '全部';
+    applyFilter();
+  });
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 页脚题材跳转 */
+  document.querySelectorAll('[data-jump]').forEach(function(a){
+    a.addEventListener('click', function(){
+      var target = a.getAttribute('data-jump');
+      var chip = chips.querySelector('.chip[data-filter="' + target + '"]');
+      if(chip) chip.click();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numSpan = btn.querySelector('span');
+      var n = parseInt(numSpan.textContent.replace(/,/g,''), 10) || 0;
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        numSpan.textContent = (n - 1).toLocaleString('en-US');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        numSpan.textContent = (n + 1).toLocaleString('en-US');
+        showToast('已点赞，感谢你的反馈');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '☆ 收藏';
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入你的剧单');
+      }
+    });
+  });
+
+  /* 分享 / 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(err){}
+      document.body.removeChild(ta);
+      showToast('入口链接已复制，快去分享给朋友');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('入口链接已复制，快去分享给朋友');
+      }, fallback);
+    }else{
+      fallback();
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click', copyLink);
+  document.getElementById('shareBtn2').addEventListener('click', copyLink);
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 600);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 推荐弹窗 */
+  var modal = document.getElementById('modal');
+  var reportForm = document.getElementById('reportForm');
+  var modalCancel = document.getElementById('modalCancel');
+  var reportText = document.getElementById('reportText');
+  function openModal(){
+    modal.classList.add('open');
+    setTimeout(function(){ reportText.focus(); }, 60);
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+  }
+  modalCancel.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+  reportForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (reportText.value || '').trim();
+    if(v.length < 4){
+      showToast('请至少写四个字，方便我们整理');
+      reportText.focus();
+      return;
+    }
+    closeModal();
+    reportForm.reset();
+    showToast('推荐已提交，我们会在整理后更新剧库');
+  });
+
+  /* 在 FAQ 区域加入一个推荐入口 */
+  var faqWrap = document.querySelector('.faq');
+  if(faqWrap){
+    var btnWrap = document.createElement('p');
+    btnWrap.style.marginTop = '1.2rem';
+    var reportBtn = document.createElement('button');
+    reportBtn.type = 'button';
+    reportBtn.className = 'btn btn-outline btn-sm';
+    reportBtn.textContent = '推荐一部剧给剧库';
+    reportBtn.addEventListener('click', openModal);
+    btnWrap.appendChild(reportBtn);
+    faqWrap.parentNode.appendChild(btnWrap);
+  }
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.example.com/#website",
+      "url": "https://www.example.com/",
+      "name": "98看剧网在线观看",
+      "description": "98看剧网在线观看提供高清剧集在线观看入口，汇集热播国产剧、短剧、纪录与动画，支持剧单筛选、收藏点赞与常见问题解答。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.example.com/?s={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.example.com/#organization",
+      "name": "98看剧网在线观看",
+      "url": "https://www.example.com/",
+      "description": "剧集信息整理与观看入口页面，覆盖悬疑、都市、古装、青春与纪实等题材。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "98看剧网在线观看是什么性质的页面？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "这是一个面向观众的剧集信息与入口整理页面，按题材、地区与更新节奏组织剧目，提供检索、筛选、收藏和剧集资讯。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "搜索框里的关键词为什么有时搜不到结果？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "搜索会同时匹配剧名与简介中的关键词，输入过于宽泛或含有错别字时可能没有结果，此时可改用题材标签筛选。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "收藏和点赞有什么不同？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "收藏表示打算看或准备回看，适合整理剧单；点赞表达已经看过并认可，数字会即时变化。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
